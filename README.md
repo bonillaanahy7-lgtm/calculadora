@@ -1,8 +1,10 @@
 import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int opcion = -1;
+
         while (opcion != 0) {
             System.out.println("------------------------");
             System.out.println("------CALCULADORA-------");
@@ -14,6 +16,7 @@ public class Main {
             System.out.println("5. Potencia");
             System.out.println("0. Salir");
             System.out.print("Ingrese su opción: ");
+
             while (!sc.hasNextInt()) {
                 System.out.println("Error: ¡Debes ingresar una opción numérica válida!");
                 System.out.print("Ingrese su opción: ");
